@@ -317,7 +317,7 @@ See LICENSE file for licensing information.
 수정 내역  
   
 1. 포트 지정 안 됨 (tls를 주면 443 전용) (domain:port로 작동하게 수정)   
-2. 클플로 한정해둠   
-3. PQC가 있는지 제대로 스캔을 못함 (도대체 어떻게 개발한건지)   
+2. 클플로 하드코딩된걸 제거  
+3. PQC가 있는지 제대로 스캔을 못함  
 4. Cipher 시험시 존재도 안 하는 3DES따위 (대체 tls 1.3이랑 3DES가 어떻게 공존한다는건지 이해불능)가 있다고 뜸   
 
