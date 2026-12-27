@@ -313,7 +313,7 @@ This mini version excludes:
 
 See LICENSE file for licensing information.
 
-======================================================
+======================================================  
 수정 내역  
   
 1. 포트 지정 안 됨 (tls를 주면 443 전용) (domain:port로 작동하게 수정)   
